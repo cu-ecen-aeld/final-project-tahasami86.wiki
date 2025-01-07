@@ -14,6 +14,20 @@ Buildroot: A powerful and flexible build system for embedded Linux systems.
 [Monitoring Library/Framework] (InfluxDB): A library or framework for collecting and storing system metrics.
 
 # Previously Discussed Content
+Buildroot Basics
+Linux Kernel Concepts
+Embedded System Design Principles
+
+# New Content
+System Monitoring
+Buildroot for System Monitoring
+
+# Source Code Organization
+Host the Buildroot configuration and build scripts within the project repository.
+
+# Schedule Page
+https://github.com/users/tahasami86/projects/2/views/1?groupedBy%5BcolumnId%5D=159336940
+
 
 
 
