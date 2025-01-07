@@ -25,6 +25,9 @@ Buildroot for System Monitoring
 # Source Code Organization
 Host the Buildroot configuration and build scripts within the project repository.
 
+# Team project members
+Taha sami
+
 # Schedule Page
 https://github.com/users/tahasami86/projects/2/views/1?groupedBy%5BcolumnId%5D=159336940
 
