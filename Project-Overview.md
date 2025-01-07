@@ -1,0 +1,22 @@
+Welcome to the final-project-tahasami86 wiki!
+# Overview
+This project aims to develop a comprehensive system monitoring solution for the Raspberry Pi 3 B V2 using Buildroot. The system will provide a web-based interface for users to easily monitor various system parameters, including CPU usage, memory utilization, disk space, network traffic.
+
+# Target Build System
+Buildroot will be used as the primary build system for creating a custom Linux image tailored to the Raspberry Pi 3 B V2.
+
+# Hardware Platform
+**Raspberry Pi 3 B V2:** The target platform for this project is the Raspberry Pi 3 B V2
+
+# Open Source Projects Used
+Buildroot: A powerful and flexible build system for embedded Linux systems.
+[Web Server] (Lighttpd): A lightweight and efficient web server to host the monitoring interface.
+[Monitoring Library/Framework] (InfluxDB): A library or framework for collecting and storing system metrics.
+
+# Previously Discussed Content
+
+
+
+
+
+
