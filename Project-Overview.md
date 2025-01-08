@@ -1,6 +1,8 @@
 Welcome to the final-project-tahasami86 wiki!
 # Overview
 This project aims to develop a comprehensive system monitoring solution for the Raspberry Pi 3 B V2 using Buildroot. The system will provide a web-based interface for users to easily monitor various system parameters, including CPU usage, memory utilization, disk space, network traffic.
+
+
 ![image](https://github.com/user-attachments/assets/fa0449da-75d7-437d-bd5a-91ed3e3a8469)
 
 
