@@ -16,8 +16,9 @@ Buildroot will be used as the primary build system for creating a custom Linux i
 
 # Open Source Projects Used
 Buildroot: A powerful and flexible build system for embedded Linux systems.
+https://buildroot.org/
 [Web Server] (Lighttpd): A lightweight and efficient web server to host the monitoring interface.
-[Monitoring Library/Framework] (InfluxDB): A library or framework for collecting and storing system metrics.
+https://www.lighttpd.net/
 
 # Previously Discussed Content
 Buildroot Basics
@@ -32,7 +33,7 @@ Buildroot for System Monitoring
 Host the Buildroot configuration and build scripts within the project repository.
 
 # Team project members
-Taha sami
+myself(Taha sami)
 
 # Schedule Page
 https://github.com/users/tahasami86/projects/2/views/1?groupedBy%5BcolumnId%5D=159336940
