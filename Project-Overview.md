@@ -17,6 +17,7 @@ Buildroot will be used as the primary build system for creating a custom Linux i
 # Open Source Projects Used
 Buildroot: A powerful and flexible build system for embedded Linux systems.
 https://buildroot.org/
+
 [Web Server] (Lighttpd): A lightweight and efficient web server to host the monitoring interface.
 https://www.lighttpd.net/
 
