@@ -1,5 +1,5 @@
 # Overview
-The project provieds an overview of installing buildroot on a rasbperry pi and sending its system information to a web server
+The project provides an overview of installing buildroot on a rasbperry pi and sending its system information to a web server
 # Video Outline
 1. starting of system data gathering
 2. Data transmitted to the Database
