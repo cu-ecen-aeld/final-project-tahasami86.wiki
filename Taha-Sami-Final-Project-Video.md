@@ -14,3 +14,7 @@ The project provieds an overview of installing buildroot on a rasbperry pi and s
 2. Making Sure all the packages which will be used in the project to be included in the buildroot img.
 3. Python debugging
 
+# Video link
+
+[Final project video](https://drive.google.com/file/d/1ydFKEjARGqp1RZhqHQ2Cpa51V4WETi2t/view?usp=sharing)
+
