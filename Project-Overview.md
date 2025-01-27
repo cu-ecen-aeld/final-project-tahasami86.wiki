@@ -14,6 +14,8 @@ Buildroot will be used as the primary build system for creating a custom Linux i
 # Hardware Platform
 **Raspberry Pi 3 B V2:** The target platform for this project is the Raspberry Pi 3 B V2
 
+
+
 # Open Source Projects Used
 Buildroot: A powerful and flexible build system for embedded Linux systems.
 https://buildroot.org/
@@ -41,7 +43,8 @@ https://github.com/users/tahasami86/projects/2/views/1?groupedBy%5BcolumnId%5D=1
 
 
 
-
+# Project Video Wiki
+[Final project video wiki](https://github.com/cu-ecen-aeld/final-project-tahasami86/wiki/Taha-Sami-Final-Project-Video)
 
 
 
